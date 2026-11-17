@@ -7,9 +7,15 @@ type Props = {
 }
 
 export default function Ball({ title, texte }: Props) {
-    const [counter, setcounter] = useState(Math.floor(Math.random() + 1));
+    const [counter, setcounter] = useState(10);
+
+
     return (
-        <div className={styles.Ball}>
+        <div className={styles.Ball} onClick={() => {
+            let newvalue = counter - 1
+            setcounter(newvalue);
+            console.log(counter);
+        }}>
             <div className={styles.Messi}>
                 {title}
             </div>
